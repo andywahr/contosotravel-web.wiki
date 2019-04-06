@@ -1,4 +1,11 @@
-Supported Backend Service transports:
+## Responsibility of the Backend Service to:
+* Retrieve the Cart Specified
+* Generate a Record Locator
+    * this way
+* Add/Update the Itinerary for that cart (UpsertItinerary Stored Proc for SQL/MySQL and Itineraries collection for Cosmos)
+* Delete the Cart (DeleteCart Stored Proc for SQL/MySQL and Carts collection for Cosmos)
+
+## Supported Backend Service transports:
 
 General format of the JSON body that is in the Message:
 
