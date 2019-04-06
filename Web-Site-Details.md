@@ -1,5 +1,3 @@
-ContosoTravel Web implementation
-
 ## Web Pages (assumption there is a Cart ID in a cookie)
 1. GET - **/ or /flights**:  Displays Flight choices
    1. Form posts to /flights/search, collecting:
