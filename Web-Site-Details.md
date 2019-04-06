@@ -40,8 +40,8 @@ ContosoTravel Web implementation
        1. PurchasedOn - DateTime offset of the current date time
 1. POST - **/cart/purhcase**: On POST, call the appropriate Purchase Service (Monolith, Http, SerivceBus, EventGrid)
    1. After calling service (either request/response or eventing style), redirect to /itinerary
-1. GET - **/itinerary: Load Itinerary by CartId, if not there, display a message saying its under process
-1. GET - **/test: Randomly generate data used to power Load test
+1. GET - **/itinerary**: Load Itinerary by CartId, if not there, display a message saying its under process
+1. GET - **/test**: Randomly generate data used to power Load test
    1. Required Fields (all input with id's and name's the same):
        1. DepartFrom - Airport Code for City
        1. DepartOn - DateTime with Timezone offset for initial flight 
